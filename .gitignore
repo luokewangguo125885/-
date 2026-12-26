@@ -1,0 +1,29 @@
+# Keil MDK 编译输出 / 调试产物
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.o
+*.d
+*.crf
+*.axf
+*.lst
+*.map
+*.dep
+*.build_log.htm
+
+# Keil 个人界面与调试配置（可由工程重新生成）
+*.uvguix.*
+*.uvoptx
+
+# 日志 / 备份 / 临时文件
+*.log
+*.bak
+*.tmp
+*~
+
+# 旧报告与导出文件（保留在本地，不进仓库）
+output/
+
+# 环境与密钥
+.env
